@@ -1,5 +1,5 @@
-* [Home _todo_](https://github.com/clm-whyte/sudoku/wiki)
-* [Testing _todo_](https://github.com/clm-whyte/sudoku/wiki/Testing)
+* [Home](https://github.com/clm-whyte/sudoku/wiki)
+* [Testing](https://github.com/clm-whyte/sudoku/wiki/Testing)
     * [Front-End Testing _todo_](https://github.com/clm-whyte/sudoku/wiki/Front-End-Testing)
     * [Unit Testing _todo_](https://github.com/clm-whyte/sudoku/wiki/Unit-Testing)
 
