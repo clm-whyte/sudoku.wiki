@@ -1,4 +1,13 @@
-* [Home](https://github.com/clm-whyte/sudoku/wiki)
-* [Testing](https://github.com/clm-whyte/sudoku/wiki/Testing)
-    * [Front-End Testing](https://github.com/clm-whyte/sudoku/wiki/Front-End-Testing)
-    * [Unit Testing](https://github.com/clm-whyte/sudoku/wiki/Unit-Testing)
+* [Home _todo_](https://github.com/clm-whyte/sudoku/wiki)
+* [Testing _todo_](https://github.com/clm-whyte/sudoku/wiki/Testing)
+    * [Front-End Testing _todo_](https://github.com/clm-whyte/sudoku/wiki/Front-End-Testing)
+    * [Unit Testing _todo_](https://github.com/clm-whyte/sudoku/wiki/Unit-Testing)
+
+***
+
+Future Pages
+* Code Styling (Linting and enforced code-style)
+* Component Development (Storybook and Chromium)
+* Front-End Development (React and Sass)
+* Back-End development with GraphQL
+* Decision to not use Typescript
