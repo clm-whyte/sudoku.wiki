@@ -1,5 +1,10 @@
 Before the project started I had a pretty good idea of what technologies I was going to use, and the reasons why. I had to tweak some of these as I progressed.
 
+## Package Management
+**NPM**
+
+This may seem arbitrary, but in configuring this project from the ground up, I've learned a tremendous amount in terms of how dependency/package management works. The choice between Yarn and NPM was irrelevant really. Maybe I would have preferred to use yarn, but honestly, it didn't really matter, and we use NPM at work.
+
 ## Front-End
 **React**
 
@@ -13,6 +18,7 @@ Similarly to React, the reason for using GraphQL is primarily because the team a
 **Apollo**
 
 The GraphQL course I took at the beginning of furlough used the Apollo Client and made some solid justifications for it. The course may have been slightly dated (given how quickly the whole industry moves), but I feel comfortable with the decision to use Apollo, and I believe it's also used by the teams at work. At this point, I'm happy to make things as easy as possible where I can; see "why I stopped trying to use Typescript".
+
 ## Testing
 ### Unit Testing
 **Jest**
@@ -20,10 +26,12 @@ The GraphQL course I took at the beginning of furlough used the Apollo Client an
 Lacking any experience whatsoever with React, I certainly had no experience writing unit tests for it. Before eventually being charmed into using Create-React-App, I was swayed into choosing Jest as my test framework of choice, and this article had much to do with that choice: [React Testing – Jest or Mocha?](https://spin.atomicobject.com/2017/05/02/react-testing-jest-vs-mocha/)
 
 So it was with great pleasure that I discovered that CRA used Jest anyway and that my decision had been validated.
+
 ### End-to-End Testing
 **Cypress**
 
 Seeing as how I need to become an expert in Cypress before I get back to work after furlough, this was a no-brainer. We're currently using Cypress but we can certainly be using better, and I'm determined to use it effectively throughout this project.
+
 ## Design
 ### Component Design
 **Storybook**
