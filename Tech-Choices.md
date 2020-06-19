@@ -23,3 +23,11 @@ So it was with great pleasure that I discovered that CRA used Jest anyway and th
 ### End-to-End Testing
 **Cypress**
 
+Seeing as how I need to become an expert in Cypress before I get back to work after furlough, this was a no-brainer. We're currently using Cypress but we can certainly be using better, and I'm determined to use it effectively throughout this project.
+## Design
+### Component Design
+**Storybook**
+
+The Create-React-App documentation has a small section on how to develop components in isolation: [Developing Components in Isolation](https://create-react-app.dev/docs/developing-components-in-isolation) and it offers two main choices; Storybook or Styleguidist. This was one of the rare times where there's a technology that we use at work and I've opted to choose the other. My understanding is that Styleguidist is primarily used as a documentation tool, and does it very well. However, Storybook appears to be geared more towards developing and testing components in isolation, as well as providing good grounds for component-level documentation.
+
+Given that I am still a QA Engineer, anything that offers me a chance to delve deeper into testing at a technical level is a bonus.
