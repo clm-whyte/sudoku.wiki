@@ -1,4 +1,5 @@
 * [Home](https://github.com/clm-whyte/sudoku/wiki)
+* [Tech Choices](https://github.com/clm-whyte/sudoku/wiki/Tech-Choices)
 * [Create-React-App](https://github.com/clm-whyte/sudoku/wiki/Create-React-App)
 * [Testing](https://github.com/clm-whyte/sudoku/wiki/Testing)
     * [Front-End Testing _todo_](https://github.com/clm-whyte/sudoku/wiki/Front-End-Testing)
