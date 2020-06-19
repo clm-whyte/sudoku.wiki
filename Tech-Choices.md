@@ -15,6 +15,11 @@ Similarly to React, the reason for using GraphQL is primarily because the team a
 The GraphQL course I took at the beginning of furlough used the Apollo Client and made some solid justifications for it. The course may have been slightly dated (given how quickly the whole industry moves), but I feel comfortable with the decision to use Apollo, and I believe it's also used by the teams at work. At this point, I'm happy to make things as easy as possible where I can; see "why I stopped trying to use Typescript".
 ## Testing
 ### Unit Testing
-* Jest 
+**Jest**
+
+Lacking any experience whatsoever with React, I certainly had no experience writing unit tests for it. Before eventually being charmed into using Create-React-App, I was swayed into choosing Jest as my test framework of choice, and this article had much to do with that choice: [React Testing – Jest or Mocha?](https://spin.atomicobject.com/2017/05/02/react-testing-jest-vs-mocha/)
+
+So it was with great pleasure that I discovered that CRA used Jest anyway and that my decision had been validated.
 ### End-to-End Testing
-* Cypress
+**Cypress**
+
