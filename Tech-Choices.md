@@ -43,3 +43,10 @@ Seeing as how I need to become an expert in Cypress before I get back to work af
 The Create-React-App documentation has a small section on how to develop components in isolation: [Developing Components in Isolation](https://create-react-app.dev/docs/developing-components-in-isolation) and it offers two main choices; Storybook or Styleguidist. This was one of the rare times where there's a technology that we use at work and I've opted to choose the other. My understanding is that Styleguidist is primarily used as a documentation tool, and does it very well. However, Storybook appears to be geared more towards developing and testing components in isolation, as well as providing good grounds for component-level documentation.
 
 Given that I am still a QA Engineer, anything that offers me a chance to delve deeper into testing at a technical level is a bonus.
+
+## Honourable Mentions
+**Typescript**
+
+I wanted to use Typescript, I really did. We're going to be using it a lot at work and it made sense to make the most of this time to understand it a little better. It just made **everything** harder. Configuring Storybook was harder, configuring ESLint was harder, configuring Jest or writing the simplest code was harder.
+
+Until I have a better understanding of the technologies listed above, I'm not going to even think about putting Typescript hurdles in my way. It felt like I spent weeks trying to get the project configured with Typescript without writing a single line of my own code.
