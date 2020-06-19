@@ -19,6 +19,10 @@ Similarly to React, the reason for using GraphQL is primarily because the team a
 
 The GraphQL course I took at the beginning of furlough used the Apollo Client and made some solid justifications for it. The course may have been slightly dated (given how quickly the whole industry moves), but I feel comfortable with the decision to use Apollo, and I believe it's also used by the teams at work. At this point, I'm happy to make things as easy as possible where I can; see "why I stopped trying to use Typescript".
 
+**MongoDB**
+
+Very little thought went into choosing the database. The GraphQL with React course I took used MongoDB which means I have an account with them and I'm slightly familiar with it as a technology.
+
 ## Testing
 ### Unit Testing
 **Jest**
