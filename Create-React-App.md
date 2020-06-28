@@ -1,5 +1,4 @@
-# Create React App
-
+<!-- markdownlint-disable MD041 -->
 Initially, I tried to avoid using [Create-React-App](https://create-react-app.dev/), possibly as an act of defiance.
 
 I wasn't going to rely on bootstrapping tools to do this! I was going to do it all on my own, and it was going to be a wonderful learning experience. The reality was that I just _kept on_ shooting myself in the foot. I restarted this project so many times because I'd choose a bunch of different technologies, only to realise two days later that they were clashing.
