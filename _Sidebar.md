@@ -1,6 +1,7 @@
 # Contents
 
 * [Home](https://github.com/clm-whyte/sudoku/wiki)
+* [Project Management](https://github.com/clm-whyte/sudoku/wiki/Project-Management)
 * [Tech Choices](https://github.com/clm-whyte/sudoku/wiki/Tech-Choices)
 * [Create-React-App](https://github.com/clm-whyte/sudoku/wiki/Create-React-App)
 * [Testing](https://github.com/clm-whyte/sudoku/wiki/Testing)
