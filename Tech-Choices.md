@@ -54,7 +54,7 @@ The Create-React-App documentation has a small section on how to develop compone
 
 Given that I am still a QA Engineer, anything that offers me a chance to delve deeper into testing at a technical level is a bonus.
 
-## Honorable Mentions
+## Honourable Mentions
 
 ### Typescript
 
