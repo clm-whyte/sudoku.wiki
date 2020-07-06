@@ -9,7 +9,7 @@
   * [Storybook](https://github.com/clm-whyte/sudoku/wiki/Storybook)
   * [Chromatic](https://github.com/clm-whyte/sudoku/wiki/Chromatic)
 * [Testing](https://github.com/clm-whyte/sudoku/wiki/Testing)
-  * [Front-End Testing _todo_](https://github.com/clm-whyte/sudoku/wiki/Front-End-Testing)
+  * [Front-End Testing](https://github.com/clm-whyte/sudoku/wiki/Front-End-Testing)
   * [Unit Testing](https://github.com/clm-whyte/sudoku/wiki/Unit-Testing)
 
 ***
