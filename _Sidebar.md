@@ -4,6 +4,7 @@
 * [Project Management](https://github.com/clm-whyte/sudoku/wiki/Project-Management)
 * [Tech Choices](https://github.com/clm-whyte/sudoku/wiki/Tech-Choices)
 * [Create-React-App](https://github.com/clm-whyte/sudoku/wiki/Create-React-App)
+* [Code Styling](https://github.com/clm-whyte/sudoku/wiki/Code-Styling)
 * [Component Development](https://github.com/clm-whyte/sudoku/wiki/Component-Development)
   * [Storybook](https://github.com/clm-whyte/sudoku/wiki/Storybook)
   * [Chromatic](https://github.com/clm-whyte/sudoku/wiki/Chromatic)
@@ -13,5 +14,4 @@
 
 ***
 
-* Code Styling (Linting and enforced code-style)
 * Front-End Development (React and Sass)
